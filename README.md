@@ -16,4 +16,4 @@ Open `index.html` in a browser, or run a local static server from this directory
 
 ## Before publishing
 
-- Confirm that `resume.pdf` contains only information you want publicly visible.
+- Confirm that the résumé PDFs contain only information you want publicly visible.
