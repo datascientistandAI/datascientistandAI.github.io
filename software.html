@@ -79,6 +79,43 @@
                 <h2 class="animate-on-scroll">Featured Development Projects</h2>
                 <div class="grid-2">
                     <div class="card project-card animate-on-scroll stagger-1 interactive-element" style="grid-column: 1 / -1; max-width: 900px; margin: 0 auto;">
+                        <h3>LogiCore — Inventory & Order Fulfillment</h3>
+                        <p class="eyebrow" style="color: var(--text-secondary); background: transparent; padding: 0; border: none; letter-spacing: 0;">University of Regina · CS 476 Team Project (Four People) · Fall 2026</p>
+
+                        <div class="workflow-preview" aria-label="Order fulfillment: lock the order, recheck stock, deduct it once, then mark the order fulfilled">
+                            <span><i data-lucide="lock" size="20"></i> Lock</span><i data-lucide="arrow-right" size="18"></i><span><i data-lucide="package-search" size="20"></i> Recheck stock</span><i data-lucide="arrow-right" size="18"></i><span><i data-lucide="package-minus" size="20"></i> Deduct once</span><i data-lucide="arrow-right" size="18"></i><span><i data-lucide="package-check" size="20"></i> Fulfilled</span>
+                        </div>
+
+                        <div class="project-case-study" style="margin-top: var(--space-sm);">
+                            <div class="grid-2" style="gap: var(--space-md);">
+                                <div>
+                                    <h4><i data-lucide="circle-help" size="18"></i> Challenge</h4>
+                                    <p>Two requests can try to fulfill the same order, or orders that share stock, at the same moment. Without protection, stock could be deducted twice.</p>
+
+                                    <h4><i data-lucide="cpu" size="18"></i> Solution</h4>
+                                    <p>Built order fulfillment as one locked database transaction: it rechecks stock, deducts it once, records each movement, and triggers low-stock alerts. If any step fails, everything rolls back.</p>
+                                </div>
+                                <div>
+                                    <h4><i data-lucide="flask-conical" size="18"></i> Testing</h4>
+                                    <p>Wrote concurrency tests that force overlapping requests to confirm that stock is never deducted twice.</p>
+
+                                    <h4><i data-lucide="layers" size="18"></i> Also Built</h4>
+                                    <p>The order-status workflow, the inventory report with CSV export, the stock-history and alert pages, and the responsive styling.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-tags">
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Express</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Transactions</span>
+                            <span class="tag">Concurrency Testing</span>
+                        </div>
+                    </div>
+
+                    <div class="card project-card animate-on-scroll stagger-2 interactive-element" style="grid-column: 1 / -1; max-width: 900px; margin: 0 auto;">
                         <h3>Design-Assist — Automated BRS/SRS Documentation</h3>
                         <p class="eyebrow" style="color: var(--text-secondary); background: transparent; padding: 0; border: none; letter-spacing: 0;">MTN Cameroon · Software Engineering Internship · Jul – Sep 2025</p>
 
@@ -118,43 +155,6 @@
                             <a href="https://github.com/datascientistandAI/design-assist" target="_blank" rel="noreferrer" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;">
                                 <i data-lucide="github" size="16"></i> View Repository
                             </a>
-                        </div>
-                    </div>
-
-                    <div class="card project-card animate-on-scroll stagger-2 interactive-element" style="grid-column: 1 / -1; max-width: 900px; margin: 0 auto;">
-                        <h3>LogiCore — Inventory & Order Fulfillment</h3>
-                        <p class="eyebrow" style="color: var(--text-secondary); background: transparent; padding: 0; border: none; letter-spacing: 0;">University of Regina · CS 476 Team Project (Four People) · Fall 2026</p>
-
-                        <div class="workflow-preview" aria-label="Order fulfillment: lock the order, recheck stock, deduct it once, then mark the order fulfilled">
-                            <span><i data-lucide="lock" size="20"></i> Lock</span><i data-lucide="arrow-right" size="18"></i><span><i data-lucide="package-search" size="20"></i> Recheck stock</span><i data-lucide="arrow-right" size="18"></i><span><i data-lucide="package-minus" size="20"></i> Deduct once</span><i data-lucide="arrow-right" size="18"></i><span><i data-lucide="package-check" size="20"></i> Fulfilled</span>
-                        </div>
-
-                        <div class="project-case-study" style="margin-top: var(--space-sm);">
-                            <div class="grid-2" style="gap: var(--space-md);">
-                                <div>
-                                    <h4><i data-lucide="circle-help" size="18"></i> Challenge</h4>
-                                    <p>Two requests can try to fulfill the same order, or orders that share stock, at the same moment. Without protection, stock could be deducted twice.</p>
-
-                                    <h4><i data-lucide="cpu" size="18"></i> Solution</h4>
-                                    <p>Built order fulfillment as one locked database transaction: it rechecks stock, deducts it once, records each movement, and triggers low-stock alerts. If any step fails, everything rolls back.</p>
-                                </div>
-                                <div>
-                                    <h4><i data-lucide="flask-conical" size="18"></i> Testing</h4>
-                                    <p>Wrote concurrency tests that force overlapping requests to confirm that stock is never deducted twice.</p>
-
-                                    <h4><i data-lucide="layers" size="18"></i> Also Built</h4>
-                                    <p>The order-status workflow, the inventory report with CSV export, the stock-history and alert pages, and the responsive styling.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="project-tags">
-                            <span class="tag">Node.js</span>
-                            <span class="tag">Express</span>
-                            <span class="tag">PostgreSQL</span>
-                            <span class="tag">JavaScript</span>
-                            <span class="tag">Transactions</span>
-                            <span class="tag">Concurrency Testing</span>
                         </div>
                     </div>
 
