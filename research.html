@@ -58,6 +58,7 @@
                         <span class="tag interactive-element">LightGBM</span>
                         <span class="tag interactive-element">Transformers</span>
                         <span class="tag interactive-element">Reinforcement Learning</span>
+                        <span class="tag interactive-element">LLM Agents</span>
                         <span class="tag interactive-element">Regime Analysis</span>
                         <span class="tag interactive-element">Leakage Controls</span>
                     </div>
@@ -104,7 +105,7 @@
                         <p class="eyebrow" style="color: var(--text-secondary); background: transparent; padding: 0; border: none; letter-spacing: 0; line-height: 1.4;">Gradient resurrection: a theoretically-derived, trust-scaled controller for continual learning.</p>
                         
                         <div class="project-case-study" style="margin-top: var(--space-sm);">
-                            <p style="font-size: 1.05rem; line-height: 1.7; margin-bottom: 0;">Gradient resurrection: a theoretically-derived, trust-scaled controller for continual learning, with full proof and an honestly-reported failed extension hypothesis.</p>
+                            <p style="font-size: 1.05rem; line-height: 1.7; margin-bottom: 0;">Gradient resurrection: a theoretically-derived, trust-scaled controller for continual learning, with full proof and an honestly-reported failed extension hypothesis. On a four-dataset mixture it reached 79.0% average accuracy, versus 78.6% for the projection-only baseline and 58.7% with no protection.</p>
                         </div>
 
                         <div class="project-tags" style="margin-top: var(--space-md);">
@@ -167,6 +168,26 @@
                             <a href="https://github.com/datascientistandAI/trading-data-plane" target="_blank" class="btn btn-outline interactive-element" style="padding: 0.75rem 1.5rem; font-size: 1rem;">
                                 <i data-lucide="github" size="18"></i> View Repository
                             </a>
+                        </div>
+                    </div>
+
+                    <!-- CARD 5 -->
+                    <div class="card project-card animate-on-scroll stagger-4 interactive-element" style="grid-column: 1 / -1; max-width: 1000px; margin: 0 auto; margin-top: var(--space-lg);">
+                        <div class="workflow-preview" aria-label="Orbit: a task goes to a strategist model, then to a helper model, and ends in a result">
+                            <span><i data-lucide="list-todo" size="20"></i> Task</span><i data-lucide="arrow-right" size="18"></i><span><i data-lucide="brain" size="20"></i> Strategist model</span><i data-lucide="arrow-right" size="18"></i><span><i data-lucide="bot" size="20"></i> Helper model</span><i data-lucide="arrow-right" size="18"></i><span><i data-lucide="circle-check" size="20"></i> Result</span>
+                        </div>
+                        <h3>Orbit: Personal AI Agent</h3>
+                        <p class="eyebrow" style="color: var(--text-secondary); background: transparent; padding: 0; border: none; letter-spacing: 0; line-height: 1.4;">A local AI agent that coordinates several language models on multi-step tasks.</p>
+
+                        <div class="project-case-study" style="margin-top: var(--space-sm);">
+                            <p style="font-size: 1.05rem; line-height: 1.7; margin-bottom: 0;">Orbit runs on a Linux laptop and works with Claude, GPT, and Gemini. The strategist model is separate from a smaller helper model. Token use is down about 90% from the first version, and I now measure the cost of each step to reduce it further. Already in use and still in development.</p>
+                        </div>
+
+                        <div class="project-tags" style="margin-top: var(--space-md);">
+                            <span class="tag interactive-element">LLM Agents</span>
+                            <span class="tag interactive-element">Multi-Model</span>
+                            <span class="tag interactive-element">Cost Measurement</span>
+                            <span class="tag interactive-element">Linux</span>
                         </div>
                     </div>
 
